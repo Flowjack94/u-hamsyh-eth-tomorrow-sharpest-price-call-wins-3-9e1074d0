@@ -13,8 +13,9 @@ researched ETH forecast to `$MAKEFUN_OUTPUT_DIR/entry.txt`:
 > ETH bounces to $1,400–$1,450 tomorrow. The $1,614 to $1,329 slide was a
 > capitulation flush on $35B of volume, not orderly distribution, and $1,300
 > held overnight as dip buyers stepped in. ETH fell 4.7% in 24 hours against
-> BTC's 2.8%, so the washout is concentrated in ETH itself and forced sellers
-> are now exhausted. The next flow is short-covering into a thin weekend book,
+> BTC's 2.8% — a 19.5% weekly slide — so the washout is concentrated in ETH
+> itself and forced sellers are now exhausted. The next flow is short-covering
+> into a thin weekend book,
 > which lifts price fast with little supply above. Wrong on a daily close below
 > $1,300: that breaks the level that held the flush and reopens $1,200.
 
